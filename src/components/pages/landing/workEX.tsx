@@ -10,16 +10,16 @@ const workExperience = [
     location: 'Jaipur, India',
     description:
       'Built scalable REST APIs using AdonisJS for a quantum computing research platform. Delivered features like OpenQASM generation, execution, and result visualization. Collaborated with researchers for integration.',
-    tech: ['AdonisJS', 'Lucid ORM', 'PostgreSQL', 'Mantine'],
+    tech: ['AdonisJS', 'Lucid ORM', 'Next.js', 'PostgreSQL', 'Mantine'],
   },
   {
-    company: 'Freelance',
+    company: 'Neocosmicx',
     role: 'Frontend Developer Intern',
     period: 'May 2024 – July 2024',
     location: 'Jaipur, India',
     description:
-      'Designed and developed custom web platforms for startups and artists. Implemented dashboards, authentication, and responsive UIs with optimized backend logic.',
-    tech: ['Next.js', 'tRPC', 'Prisma', 'Vercel'],
+      'Designed and developed website for startUp Neocosmicx. Implemented several animations, responsive pages, and eye caching UIs with optimized backend logic.',
+    tech: ['Next.js','Mantine', 'tRPC', 'Prisma', 'Vercel'],
   },
 ];
 
