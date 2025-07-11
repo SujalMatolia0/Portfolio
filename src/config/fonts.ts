@@ -1,4 +1,4 @@
-import { Eater, Prata, Rubik_Pixels, Rubik_Wet_Paint, Splash, Syne_Mono } from 'next/font/google';
+import { Eater, Prata } from 'next/font/google';
 
 const eater = Eater({
   weight: '400',
