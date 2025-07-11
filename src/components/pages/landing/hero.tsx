@@ -1,19 +1,16 @@
 'use client';
 import { COLOR } from '@/config/colors';
 import { FONTS } from '@/config/fonts';
+import { useMediaQuerys } from '@/lib/hooks/use-media-querys';
 import { rem, Stack, Text, Title } from '@mantine/core';
 
 export const LandingHero = () => {
+  const { MD } = useMediaQuerys();
   return (
-    <Stack
-      mih="87vh"
-      justify="center"
-      align="center"
-      gap="xs"
-      bg="transparent"
-    >
+    <Stack mih="87vh" justify="center" align="center" gap="xs" bg="transparent">
       <Title
-        size={rem(80)}
+        ta="center"
+        size={MD ? rem(80) : rem(50)}
         c={COLOR.IVORY}
         ff={FONTS.RUBIK_WET_PAINT}
         style={{
@@ -38,7 +35,7 @@ export const LandingHero = () => {
       <Text
         size="lg"
         mt="xs"
-        c='dimmed'
+        c="dimmed"
         style={{
           fontStyle: 'italic',
           fontWeight: 500,

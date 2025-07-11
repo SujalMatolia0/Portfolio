@@ -29,19 +29,19 @@ export const CommonFooter = () => {
       </Text>
 
       <Group mt="md" justify="center" gap="lg">
-        <Anchor href="mailto:sujal@example.com" target="_blank">
+        <Anchor href="mailto:matoliasujal@gmail.com" target="_blank">
           <ActionIcon size="lg" variant="light" color="red">
             <IconMail />
           </ActionIcon>
         </Anchor>
 
-        <Anchor href="https://github.com/sujalmatolia" target="_blank">
+        <Anchor href="https://github.com/SujalMatolia0" target="_blank">
           <ActionIcon size="lg" variant="light" color="red">
             <IconBrandGithub />
           </ActionIcon>
         </Anchor>
 
-        <Anchor href="https://linkedin.com/in/sujalmatolia" target="_blank">
+        <Anchor href="www.linkedin.com/in/sujal-sharma-0148a523a" target="_blank">
           <ActionIcon size="lg" variant="light" color="red">
             <IconBrandLinkedin />
           </ActionIcon>
@@ -49,7 +49,7 @@ export const CommonFooter = () => {
       </Group>
 
       <Text size="xs" c="dimmed" mt="md">
-        © {new Date().getFullYear()} Sujal Sharma. All rights reserved.
+        © {new Date().getFullYear()} TkBoom. All rights reserved.
       </Text>
     </Stack>
   );
