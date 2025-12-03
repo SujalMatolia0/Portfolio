@@ -20,7 +20,7 @@ const projects = [
     description:
       'Custom art e-commerce platform with artwork catalog, secure checkout, and admin dashboard. (In Progress)',
     image: '/artcraft.png',
-    github: 'https://github.com/your-username/artcraft-marketplace',
+    github: 'https://github.com/SujalMatolia0/ArtCraft-marketplace.git',
     live: '',
     stack: ['Next.js', 'TypeScript', 'Razorpay', 'Supabase', 'Mantine'],
   },
@@ -29,7 +29,7 @@ const projects = [
     description:
       'GitHub-based platform for AI/ML hackathons with role-based access, certificate generation, and admin tools.',
     image: '/locus.png',
-    github: 'https://github.com/your-username/locus',
+    github: 'https://github.com/SujalMatolia0/locus-hack.git',
     live: '',
     stack: ['Next.js', 'Prisma', 'PostgreSQL', 'Mantine'],
   },

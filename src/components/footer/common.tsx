@@ -41,7 +41,7 @@ export const CommonFooter = () => {
           </ActionIcon>
         </Anchor>
 
-        <Anchor href="www.linkedin.com/in/sujal-sharma-0148a523a" target="_blank">
+        <Anchor href="https://www.linkedin.com/in/sujal-sharma-0148a523a/" target="_blank">
           <ActionIcon size="lg" variant="light" color="red">
             <IconBrandLinkedin />
           </ActionIcon>
