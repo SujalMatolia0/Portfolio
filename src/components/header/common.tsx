@@ -1,6 +1,4 @@
-import { COLOR } from '@/config/colors';
-import { FONTS } from '@/config/fonts';
-import { AspectRatio, Button, Group, Image, Title } from '@mantine/core';
+import { AspectRatio, Button, Group, Image } from '@mantine/core';
 import Link from 'next/link';
 
 export const CommonHeader = () => {
